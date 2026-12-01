@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doce Encanto - Confeitaria</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>🍰 Doce Encanto</h1>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#produtos">Produtos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section class="inicio" id="inicio">
+    <div>
+      <h2>Doces feitos com carinho!</h2>
+      <p>Bolos e sobremesas para deixar seu dia mais gostoso.</p>
+      <a class="botao" href="#produtos">Ver produtos</a>
+    </div>
+  </section>
+
+  <main>
+    <section id="produtos">
+      <h2>Nossos produtos</h2>
+      <div class="produtos">
+        <article class="produto">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80" alt="Bolo de chocolate">
+          <h3>Bolo de chocolate</h3>
+          <p>Delicioso bolo com cobertura de chocolate.</p>
+          <strong>R$ 60,00</strong>
+          <button class="adicionar" data-nome="Bolo de chocolate">Adicionar</button>
+        </article>
+        <article class="produto">
+          <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&q=80" alt="Doce no pote">
+          <h3>Doce no pote</h3>
+          <p>Creme e chocolate em camadas.</p>
+          <strong>R$ 12,00</strong>
+          <button class="adicionar" data-nome="Doce no pote">Adicionar</button>
+        </article>
+        <article class="produto">
+          <img src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?auto=format&fit=crop&w=700&q=80" alt="Cupcakes">
+          <h3>Cupcakes</h3>
+          <p>Bolinhos com cobertura especial.</p>
+          <strong>R$ 8,00</strong>
+          <button class="adicionar" data-nome="Cupcakes">Adicionar</button>
+        </article>
+      </div>
+      <p class="sacola">Itens adicionados: <strong id="quantidade">0</strong></p>
+      <p id="aviso" aria-live="polite"></p>
+    </section>
+
+    <section class="sobre" id="sobre">
+      <h2>Sobre nós</h2>
+      <p>A Doce Encanto prepara bolos e doces com muito carinho. Queremos deixar seus momentos mais especiais com produtos saborosos e feitos com cuidado.</p>
+    </section>
+
+    <section id="contato">
+      <h2>Entre em contato</h2>
+      <p>Faça sua encomenda ou tire suas dúvidas:</p>
+      <p><strong>E-mail:</strong> contato@doceencanto.com</p>
+      <p><strong>Horário:</strong> Segunda a sábado, das 9h às 18h.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Doce Encanto - Feito com carinho.</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

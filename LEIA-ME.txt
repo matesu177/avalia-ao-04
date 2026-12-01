@@ -1,0 +1,14 @@
+DOCE ENCANTO - VERSAO SIMPLES
+
+COMO ABRIR:
+1. Extraia o arquivo ZIP.
+2. Abra a pasta doce-encanto-simples.
+3. Clique duas vezes em index.html para abrir no navegador.
+
+ARQUIVOS:
+- index.html: conteúdo do site.
+- css/style.css: aparência, cores e adaptação para celular.
+- js/script.js: botão de adicionar produto e contador.
+
+As imagens são carregadas da internet, então precisam de conexão.
+O botão de adicionar é uma demonstração simples, não realiza uma compra real.
